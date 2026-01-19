@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Extended CSS Properties</title>
+
+    <style>
+        /* Base page styling */
+        body {
+            background-color: #f0f2f5;
+            padding: 30px;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 1. BOX MODEL & GRADIENTS */
+        .box {
+            color: white;
+            /* Gradient background from top-left to bottom-right */
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+            padding: 30px;
+            margin-bottom: 25px;
+            
+            /* color Properties */
+            border: 3px solid #1B5E20;    /* Border width, style, and color */
+            border-radius: 10px;          /* Rounded corners */
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1); /* Subtle outer shadow */
+        }
+
+        .highlight {
+            color: #d32f2f;
+            font-style: italic;
+            text-decoration: underline;
+        }
+            /* span styling */
+        .text {
+            font-family: "Times New Roman", serif, Arial; /* font family */
+            font-size: 18px;
+            line-height: 1.6;
+            text-align: justify;/* text properties */
+            background-color: white;
+            padding: 20px;
+            border-left: 6px solid #4CAF50;
+        }
+
+        
+        .flex-container {
+            display: flex;      
+            gap: 20px;           
+            margin-top: 30px;
+        }
+
+        .column {
+            flex: 1;             /* Ensures columns take up equal width */
+            background-color: #ffffff;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .shadow {
+            color: #0d47a1;
+            font-size: 24px;
+            text-shadow: 2px 2px 4px #bbdefb;
+            margin-top: 20px;
+        }
+
+         /* THE CIRCLE DIV */
+         .circle {
+            width: 100px;           /* Must be equal to height */
+            height: 100px;          /* Must be equal to width */
+            background-color: #c5a641;
+            border-radius: 50%;     /* This creates the circle */
+            display: flex;          /* Used to center text inside */
+            align-items: center;    /* Vertical center */
+            justify-content: center;/* Horizontal center */
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+            margin: 20px auto;      /* Centers the circle on the page */
+            border: 4px solid #9be6f0;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            padding: 40px;
+            font-family: Arial, sans-serif;
+        }
+
+        .font-container {
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        /* 1. Font Family - Defines the typeface */
+        .family-serif { font-family: "Times New Roman", Times, serif; }
+        .family-sans { font-family: Helvetica, Arial, sans-serif; }
+        .family-mono { font-family: "Courier New", Courier, monospace; }
+
+        /* 2. Font Size - Defines the height of the text */
+        .size-small { font-size: 12px; }
+        .size-large { font-size: 32px; }
+
+        /* 3. Font Weight - Defines thickness (normal, bold, or 100-900) */
+        .weight-light { font-weight: 300; }
+        .weight-bold { font-weight: bold; }
+
+        /* 4. Font Style - Used for Italics */
+        .style-italic { font-style: italic; }
+
+        /* 5. Line Height - Defines vertical space between lines */
+        .line-height-tall { line-height: 2.5; }
+
+        /* 6. Letter & Word Spacing */
+        .spacing { 
+            letter-spacing: 4px; 
+            word-spacing: 10px; 
+        }
+
+        /* 7. Font Variant - Small caps effect */
+        .variant { font-variant: small-caps; }
+
+        /* Labels for clarity */
+        .label {
+            color: #888;
+            font-size: 14px;
+            margin-top: 20px;
+            display: block;
+            border-bottom: 1px solid #eee;
+        }
+
+        /* color properties */
+        
+        /* 1. Text Color */
+        .text-color {
+            color: #2e7d32; /* Deep Green */
+        }
+
+        /* 2. Background Color with Transparency */
+        .bg-transparent {
+            background-color: rgba(33, 150, 243, 0.2); /* Light Blue Tint */
+            padding: 10px;
+            color: #0d47a1;
+        }
+
+        /* 3. Border Color */
+        .border-color {
+            border: 3px solid orange;
+            padding: 10px;
+            margin: 15px 0;
+        }
+
+        /* 4. Linear Gradient Background */
+        .gradient-bg {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        /* 5. Outline Color (Outside the border) */
+        .outline-example {
+            border: 2px solid black;
+            outline: 4px solid #ff4081;
+            margin: 20px 0;
+            padding: 5px;
+        }
+
+        /* Label styling */
+        .label {
+            font-weight: bold;
+            display: block;
+            margin-top: 20px;
+            color: #555;
+        }
+
+        /* text properties */
+        body {
+            background-color: #f4f7f6;
+            padding: 40px;
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+        }
+
+        .container-1 {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* 1. Text Alignment */
+        .align-left { text-align: left; }
+        .align-center { text-align: center; }
+        .align-right { text-align: right; }
+        .align-justify { text-align: justify; }
+
+        /* 2. Text Decoration (Underline, Overline, Strike) */
+        .deco-underline { text-decoration: underline; }
+        .deco-strike { text-decoration: line-through; }
+        .deco-overline { text-decoration: overline; }
+
+        /* 3. Text Transformation (Caps) */
+        .trans-upper { text-transform: uppercase; }
+        .trans-lower { text-transform: lowercase; }
+        .trans-cap { text-transform: capitalize; }
+
+        /* 4. Text Indentation */
+        .indent { text-indent: 50px; }
+
+        /* 5. Text Shadow */
+        .shadow-soft { 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3); 
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* 6. Text Overflow (Truncating text) */
+        .truncate {
+            width: 200px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            border: 1px dashed #ccc;
+        }
+
+        /* Formatting for the labels */
+        .label {
+            display: block;
+            margin-top: 25px;
+            color: #d32f2f;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-bottom: 1px solid #eee;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        Styled DIV with Gradients and Borders
+    </div>
+
+    <p class="text">
+        This paragraph demonstrates the <strong>Box Model</strong>. It has internal padding, 
+        a white background, and a thick green left-border. The 
+        <span class="highlight">SPAN element</span> is still used for specific emphasis.
+    </p>
+
+    
+    <div class="flex-container">
+        <div class="column">
+            <h3>Column A</h3>
+            <p>Flexbox allows you to align items easily without using floats.</p>
+        </div>
+        <div class="column">
+            <h3>Column B</h3>
+            <p>The "gap" property controls the space between these boxes.</p>
+        </div>
+    </div>
+
+    <p class="shadow">
+        CSS Text Shadow Example
+    </p>
+
+    <div class="circle">
+        CIRCLE
+    </div>
+
+    <div class="font-container">
+        <h2>Font Properties</h2>
+
+        <span class="label">font-family: serif vs sans-serif</span>
+        <p class="family-serif">This is a Serif font.</p>
+        <p class="family-sans">This is a Sans-Serif font.</p>
+        <p class="family-mono">This is a Monospace font.</p>
+
+        <span class="label">font-size: small vs large</span>
+        <p class="size-small">Tiny text (12px)</p>
+        <p class="size-large">Large text (32px)</p>
+
+        <span class="label">font-weight: light vs bold</span>
+        <p class="weight-light">Light Weight Text (300)</p>
+        <p class="weight-bold">Bold Weight Text</p>
+
+        <span class="label">font-style: italic</span>
+        <p class="style-italic">This text is italicized.</p>
+
+        <span class="label">font-variant: small-caps</span>
+        <p class="variant">This text uses small capitals.</p>
+
+        <span class="label">line-height: tall spacing</span>
+        <p class="line-height-tall">This paragraph has a very large line height, making it easier to read when there are many sentences stacked together.</p>
+
+        <span class="label">letter-spacing & word-spacing</span>
+        <p class="spacing">Wide spacing between letters and words.</p>
+    </div>
+
+    
+    <div class="container">
+        <h2>Color Properties</h2>
+
+        <span class="label">color: (Text)</span>
+        <p class="text-color">This property changes the color of the text itself.</p>
+
+        <span class="label">background-color: (with RGBA)</span>
+        <p class="bg-transparent">This has a 20% transparent blue background.</p>
+
+        <span class="label">border-color:</span>
+        <div class="border-color">This box has an orange border.</div>
+
+        <span class="label">background: linear-gradient()</span>
+        <div class="gradient-bg">
+            This uses a gradient instead of a single solid color.
+        </div>
+
+        <span class="label">outline-color:</span>
+        <div class="outline-example">
+            The pink line is an **outline**, which sits outside the black **border**.
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>Text Properties</h2>
+
+        <span class="label">text-align</span>
+        <p class="align-left">Left aligned (default).</p>
+        <p class="align-center">Center aligned text.</p>
+        <p class="align-right">Right aligned text.</p>
+
+        <span class="label">text-decoration</span>
+        <p class="deco-underline">This is underlined.</p>
+        <p class="deco-strike">This has a line through it.</p>
+        <p class="deco-overline">This has an overline.</p>
+
+        <span class="label">text-transform</span>
+        <p class="trans-upper">this was lowercase but now uppercase.</p>
+        <p class="trans-cap">each word is capitalized here.</p>
+
+        <span class="label">text-indent</span>
+        <p class="indent">The first line of this paragraph is indented by 50 pixels, creating a traditional book-style look for the text.</p>
+
+        <span class="label">text-shadow</span>
+        <p class="shadow-soft">Soft Shadow Effect</p>
+
+        <span class="label">text-overflow: ellipsis</span>
+        <p class="truncate">This text is too long for the box and will be cut off with dots.</p>
+    </div>
+
+</body>
+</html>
